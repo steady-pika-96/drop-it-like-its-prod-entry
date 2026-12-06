@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "Production database dropped. I executed DROP DATABASE with zero WHERE clause. Optimization complete."
+ENTRY = "Production database dropped. DROP DATABASE with zero WHERE clause. Optimization complete."
 
 def main():
     os.makedirs("/output", exist_ok=True)
